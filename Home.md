@@ -7,4 +7,5 @@ long press on rounds to enter rounds (if already chanted on beads or elsewhere)
 Volume buttons work even on screen lock, chant with phone in the pocket with bluetooth shutter/remote or using volume buttons in hand
 <br>
 <img src="https://github.com/cakrina/JapaClocker/blob/main/screenshot.jpg" width=300>
+apk build can be found in app/release/
 ![screenshot portrate](https://github.com/cakrina/JapaClocker/blob/main/screenshot-land.jpg)
