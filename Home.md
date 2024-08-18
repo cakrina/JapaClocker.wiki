@@ -1,0 +1,7 @@
+Welcome to the JapaClocker wiki!
+Simple clicker and clocker app for HareKrishnas
+Chant and be happy! 
+clicking is done by volume buttons or tapping on mantras
+long press on mantras for reset counter
+long press on rounds to enter rounds (if already chanted on beads or elsewhere)
+Volume buttons work even on screen lock, chant with phone in the pocket with bluetooth shutter/remote or using volume buttons in hand
