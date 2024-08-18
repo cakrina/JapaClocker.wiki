@@ -1,3 +1,4 @@
+![screenshot portrate](https://github.com/cakrina/JapaClocker/blob/main/screenshot.jpg)
 Welcome to the JapaClocker wiki!
 Simple clicker and clocker app for HareKrishnas
 Chant and be happy! 
